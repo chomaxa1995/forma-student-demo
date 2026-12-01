@@ -82,6 +82,21 @@ export function initializeAuth() {
   return session?.access ? "session" : "login";
 }
 
+export function openEmailLink(value) {
+  const invalid = new Error("ჩასვი Forma-ს მოწვევის ან პაროლის აღდგენის სრული ბმული.");
+  let link;
+  try { link = new URL(value.trim()); } catch { throw invalid; }
+  const hosts = ["chomakhidze.com.ge", "www.chomakhidze.com.ge", "forma-student-demo.netlify.app"];
+  if (link.protocol !== "https:" || !hosts.includes(link.host) || link.username || link.password) throw invalid;
+  const entries = Array.from(new URLSearchParams(link.hash.slice(1)));
+  if (entries.length !== 1) throw invalid;
+  const [key, valueToken] = entries[0];
+  if (!["invite_token", "recovery_token"].includes(key) || !/^[a-zA-Z0-9._~-]{1,4096}$/.test(valueToken)) throw invalid;
+  // Run the same local callback as an email click, without navigating to the pasted domain.
+  history.replaceState(null, "", "/admin/#" + new URLSearchParams([[key, valueToken]]));
+  return initializeAuth();
+}
+
 export async function profile() {
   return request(identity + "/user", json("GET", undefined, await token()));
 }

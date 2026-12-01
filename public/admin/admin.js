@@ -41,6 +41,9 @@ function authMode(next) {
   $("password-label").textContent = newPassword ? "ახალი პაროლი (მინიმუმ 8 სიმბოლო)" : "პაროლი";
   $("switch-auth").hidden = false;
   $("switch-auth").textContent = next === "login" ? "პაროლი დამავიწყდა" : "შესვლაზე დაბრუნება";
+  $("email-link-help").hidden = next !== "login";
+  $("email-link-help").open = false;
+  $("email-link").value = "";
   message("auth-status");
 }
 
@@ -212,6 +215,20 @@ $("auth-form").addEventListener("submit", async event => {
 });
 
 $("switch-auth").addEventListener("click", () => authMode(mode === "login" ? "reset" : "login"));
+
+$("email-link-form").addEventListener("submit", event => {
+  event.preventDefault();
+  const value = $("email-link").value;
+  $("email-link").value = "";
+  if ($("auth-submit").disabled) return;
+  try {
+    authMode(auth.openEmailLink(value));
+    $("password").focus();
+  } catch (error) {
+    message("auth-status", error.message, true);
+    $("email-link").focus();
+  }
+});
 
 function dirty() {
   return schema && !$("editor").hidden && (loadingPhotos > 0 || changes().length > 0);

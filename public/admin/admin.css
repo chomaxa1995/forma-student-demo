@@ -166,6 +166,20 @@ button {
   margin-top: .6rem;
 }
 
+#email-link-help {
+  margin-top: .8rem;
+  border-top: 1px solid var(--line);
+  padding-top: .8rem;
+}
+
+#email-link-help summary {
+  cursor: pointer;
+}
+
+#email-link-form {
+  margin-top: .7rem;
+}
+
 :disabled {
   opacity: .55;
   cursor: default;

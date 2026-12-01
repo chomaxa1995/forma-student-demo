@@ -26,6 +26,15 @@
         <button class="primary" id="auth-submit">შესვლა</button>
       </form>
       <button class="text-button" id="switch-auth" type="button" hidden>პაროლი დამავიწყდა</button>
+      <details id="email-link-help" hidden>
+        <summary>წერილის ბმული არ იხსნება?</summary>
+        <form id="email-link-form" autocomplete="off">
+          <label>ჩასვი მოწვევის ან პაროლის აღდგენის ბმული
+            <input id="email-link" type="password" autocomplete="off" spellcheck="false" required>
+          </label>
+          <button class="quiet" type="submit">ბმულის გახსნა</button>
+        </form>
+      </details>
       <p id="auth-status" role="status" class="status"></p>
     </section>
     <section id="editor" hidden>
