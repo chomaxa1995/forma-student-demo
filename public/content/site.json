@@ -1,0 +1,59 @@
+{
+  "shared": {
+    "brand": "forma",
+    "navHome": "მთავარი",
+    "navLab": "ლაბორატორია",
+    "eyebrow": "ტიპოგრაფიის სტუდია"
+  },
+  "home": {
+    "titleFirst": "Ipsum",
+    "titleSecond": "Lorem",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "button": "გახსენი ლაბორატორია",
+    "posterBrand": "FORMA",
+    "posterEdition": "TYPE STUDIES",
+    "posterTitle": "Forma Circularis",
+    "posterCaption": "წრიული ფორმა",
+    "samplesTitle": "შრიფტის ნიმუშები"
+  },
+  "samples": {
+    "serifGlyph": "Ag",
+    "serifTitle": "Serif",
+    "serifLabel": "სერიფული",
+    "sansGlyph": "Rr",
+    "sansTitle": "Sans Serif",
+    "sansLabel": "უსერიფო",
+    "monoGlyph": "Mm",
+    "monoTitle": "Monospace",
+    "monoLabel": "თანაბარსიგანიანი"
+  },
+  "lab": {
+    "title": "ლაბორატორია",
+    "intro": "აირჩიე შრიფტი და შეცვალე მისი ზომა.",
+    "proofBrand": "FORMA",
+    "proofLabel": "შრიფტის ნიმუში",
+    "specimen": "Lorem ipsum dolor sit amet."
+  },
+  "form": {
+    "typeface": "შრიფტის სტილი",
+    "serif": "Serif",
+    "sans": "Sans Serif",
+    "mono": "Monospace",
+    "size": "ზომა",
+    "unit": "px"
+  },
+  "footer": {
+    "left": "Forma © 2026",
+    "right": "სტუდენტური დემო"
+  },
+  "photos": {
+    "posterImage": "",
+    "posterAlt": "",
+    "serifImage": "",
+    "serifAlt": "",
+    "sansImage": "",
+    "sansAlt": "",
+    "monoImage": "",
+    "monoAlt": ""
+  }
+}

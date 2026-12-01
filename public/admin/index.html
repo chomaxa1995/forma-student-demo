@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light">
+  <title>ადმინ პანელი — Forma</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/admin/admin.css">
+  <script type="module" src="/admin/admin.js"></script>
+</head>
+<body>
+  <header>
+    <a href="/" class="brand" aria-label="Forma — მთავარი">forma<span>.</span></a>
+    <div class="actions"><a href="/">საიტზე გადასვლა</a><button class="quiet" id="logout" hidden>გასვლა</button></div>
+  </header>
+  <main>
+    <section class="auth" id="auth">
+      <h1 id="auth-title">ადმინ პანელი</h1>
+      <p id="auth-intro">შედი მოწვეული ანგარიშით.</p>
+      <form id="auth-form" hidden>
+        <label id="email-row">ელფოსტა<input id="email" type="email" autocomplete="username" required></label>
+        <label id="password-row"><span id="password-label">პაროლი</span><input id="password" type="password" autocomplete="current-password" required></label>
+        <button class="primary" id="auth-submit">შესვლა</button>
+      </form>
+      <button class="text-button" id="switch-auth" type="button" hidden>პაროლი დამავიწყდა</button>
+      <p id="auth-status" role="status" class="status"></p>
+    </section>
+    <section id="editor" hidden>
+      <div class="editor-title"><div><h1>ადმინ პანელი</h1><p id="account"></p></div>
+        <button class="primary" id="review" disabled>ცვლილებების გადახედვა</button>
+      </div>
+      <div class="layout">
+        <nav id="groups" aria-label="რედაქტირების სექციები"></nav>
+        <section id="section" class="panel" aria-labelledby="section-title">
+          <h2 id="section-title"></h2><div id="fields"></div>
+        </section>
+      </div>
+      <p role="status" id="editor-status" class="status"></p>
+    </section>
+    <dialog id="review-dialog" aria-labelledby="review-title">
+      <h2 id="review-title">ცვლილებების გადახედვა</h2>
+      <div id="changes"></div>
+      <p id="publish-status" role="status" class="status"></p>
+      <div class="dialog-actions"><button class="quiet" id="back">რედაქტირებაზე დაბრუნება</button><button class="primary" id="publish">გამოქვეყნება</button></div>
+    </dialog>
+    <noscript>ადმინ პანელის გამოსაყენებლად ჩართე JavaScript.</noscript>
+  </main>
+</body>
+</html>

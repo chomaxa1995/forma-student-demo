@@ -1,2 +1,3 @@
 [build]
-  publish = "public"
+  command = "node content/build.mjs"
+  publish = "dist"

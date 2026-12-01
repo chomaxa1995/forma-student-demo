@@ -6,37 +6,41 @@
   <meta name="description" content="Forma — ტიპოგრაფიის სასწავლო დემო და შრიფტების ლაბორატორია.">
   <meta name="theme-color" content="#f7f6f1">
   <title>Forma — მთავარი</title>
+  <script src="/content/identity-redirect.js"></script>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header wrap">
-    <a class="brand" href="index.html" aria-label="Forma — მთავარი"><span class="mark" aria-hidden="true"></span>forma<span class="brand-dot">.</span></a>
-    <nav aria-label="მთავარი მენიუ"><a href="index.html" aria-current="page">მთავარი</a><a href="lab.html">ლაბორატორია</a></nav>
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span data-text="shared.brand">forma</span><span class="brand-dot">.</span></a>
+    <nav aria-label="მთავარი მენიუ"><a href="index.html" aria-current="page" data-text="shared.navHome">მთავარი</a><a href="lab.html" data-text="shared.navLab">ლაბორატორია</a></nav>
   </header>
   <main class="wrap">
     <section class="hero">
       <div class="intro">
-        <p class="eyebrow"><span class="accent-line"></span> ტიპოგრაფიის სტუდია</p>
-        <h1 lang="la">Ipsum<br><em>Lorem</em></h1>
-        <p class="description" lang="la">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-        <a class="button" href="lab.html">გახსენი ლაბორატორია</a>
+        <p class="eyebrow"><span class="accent-line"></span> <span data-text="shared.eyebrow">ტიპოგრაფიის სტუდია</span></p>
+        <h1 lang="la"><span data-text="home.titleFirst">Ipsum</span><br><em data-text="home.titleSecond">Lorem</em></h1>
+        <p class="description" lang="la" data-text="home.description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <a class="button" href="lab.html" data-text="home.button">გახსენი ლაბორატორია</a>
       </div>
-      <figure class="poster" aria-label="ნარინჯისფერი ტიპოგრაფიული პოსტერი შავი კონცენტრული რგოლებით">
-        <div class="poster-top" aria-hidden="true"><b>FORMA<span>®</span></b><span>TYPE STUDIES</span></div>
-        <div class="poster-print" aria-hidden="true"><div class="rings rings-one"></div><div class="rings rings-two"></div></div>
-        <figcaption><strong lang="la">Forma Circularis</strong><span>წრიული ფორმა</span></figcaption>
+      <figure class="poster">
+        <div class="poster-top" aria-hidden="true"><b><span data-text="home.posterBrand">FORMA</span><sup>®</sup></b><span data-text="home.posterEdition">TYPE STUDIES</span></div>
+        <div class="poster-print">
+          <template data-photo="poster"></template>
+          <div class="poster-drawing" role="img" aria-label="ნარინჯისფერი პოსტერი შავი კონცენტრული რგოლებით"><div class="rings rings-one"></div><div class="rings rings-two"></div></div>
+        </div>
+        <figcaption><strong lang="la" data-text="home.posterTitle">Forma Circularis</strong><span data-text="home.posterCaption">წრიული ფორმა</span></figcaption>
       </figure>
     </section>
     <section class="collection" aria-labelledby="samples">
-      <div class="section-heading"><h2 id="samples">შრიფტის ნიმუშები</h2><span class="rule"></span></div>
+      <div class="section-heading"><h2 id="samples" data-text="home.samplesTitle">შრიფტის ნიმუშები</h2><span class="rule"></span></div>
       <div class="samples">
-        <a class="sample" href="lab.html#serif"><span class="tile tile-serif" aria-hidden="true">Ag</span><span><b lang="en">Serif</b><small>სერიფული</small></span></a>
-        <a class="sample" href="lab.html#sans"><span class="tile tile-sans" aria-hidden="true">Rr</span><span><b lang="en">Sans Serif</b><small>უსერიფო</small></span></a>
-        <a class="sample" href="lab.html#mono"><span class="tile tile-mono" aria-hidden="true">Mm</span><span><b lang="en">Monospace</b><small>თანაბარსიგანიანი</small></span></a>
+        <a class="sample" href="lab.html#serif"><span class="tile tile-serif"><template data-photo="serif"></template><span aria-hidden="true" data-text="samples.serifGlyph">Ag</span></span><span><b lang="en" data-text="samples.serifTitle">Serif</b><small data-text="samples.serifLabel">სერიფული</small></span></a>
+        <a class="sample" href="lab.html#sans"><span class="tile tile-sans"><template data-photo="sans"></template><span aria-hidden="true" data-text="samples.sansGlyph">Rr</span></span><span><b lang="en" data-text="samples.sansTitle">Sans Serif</b><small data-text="samples.sansLabel">უსერიფო</small></span></a>
+        <a class="sample" href="lab.html#mono"><span class="tile tile-mono"><template data-photo="mono"></template><span aria-hidden="true" data-text="samples.monoGlyph">Mm</span></span><span><b lang="en" data-text="samples.monoTitle">Monospace</b><small data-text="samples.monoLabel">თანაბარსიგანიანი</small></span></a>
       </div>
     </section>
   </main>
-  <footer class="wrap"><span>Forma © 2026</span><span>სტუდენტური დემო</span></footer>
+  <footer class="wrap"><span data-text="footer.left">Forma © 2026</span><span data-text="footer.right">სტუდენტური დემო</span></footer>
 </body>
 </html>

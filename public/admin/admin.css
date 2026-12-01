@@ -1,0 +1,309 @@
+:root {
+  --paper: #f7f6f1;
+  --ink: #22231e;
+  --muted: #595b53;
+  --line: #cecec3;
+  --accent: #c84b26;
+  --tint: #e8e6dc;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.55 "Helvetica Neue",Arial,sans-serif;
+}
+
+[hidden] {
+  display: none!important;
+}
+
+header,main {
+  width: min(1080px,90%);
+  margin: auto;
+}
+
+header,.actions,.editor-title,.dialog-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+header {
+  min-height: 74px;
+  border-bottom: 1px solid var(--line);
+}
+
+header a {
+  color: inherit;
+  text-decoration: none;
+}
+
+header .actions a:hover {
+  text-decoration: underline;
+}
+
+.brand {
+  font: bold 2.1rem/1 Arial,sans-serif;
+  letter-spacing: -.08em;
+}
+
+.brand span {
+  color: var(--accent);
+}
+
+main {
+  padding-block: clamp(2rem,5vw,4rem);
+}
+
+.auth,.panel,dialog {
+  background: #fffef9;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.auth {
+  max-width: 440px;
+  margin: 3vh auto;
+  padding: clamp(1.3rem,4vw,2.25rem);
+  border-top: 4px solid var(--accent);
+}
+
+h1,h2,h3,p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+h1 {
+  font-size: clamp(1.65rem,4vw,2.6rem);
+  letter-spacing: -.04em;
+  line-height: 1.2;
+}
+
+.auth p,.editor-title p {
+  color: var(--muted);
+  margin: .65rem 0 1.2rem;
+}
+
+label {
+  display: grid;
+  gap: .4rem;
+  font-weight: 600;
+}
+
+.auth label {
+  margin-bottom: 1rem;
+}
+
+input,textarea,button {
+  font: inherit;
+}
+
+input:not([type=file]),textarea {
+  display: block;
+  width: 100%;
+  border: 1px solid #96988d;
+  border-radius: 4px;
+  padding: .6rem .75rem;
+  background: #fff;
+  color: var(--ink);
+  font-weight: 400;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 2.9rem;
+}
+
+input[type=file] {
+  max-width: 100%;
+  font-weight: 400;
+}
+
+button {
+  cursor: pointer;
+}
+
+.primary,.quiet,.text-button {
+  border-radius: 4px;
+  padding: .56rem .9rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.primary {
+  background: var(--ink);
+  border: 1px solid var(--ink);
+  color: white;
+}
+
+.primary:hover:not(:disabled) {
+  background: #43453a;
+}
+
+.quiet {
+  color: var(--ink);
+  border: 1px solid var(--line);
+  background: transparent;
+}
+
+.text-button {
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: .22em;
+  padding-inline: 0;
+}
+
+.auth .text-button {
+  margin-top: .6rem;
+}
+
+:disabled {
+  opacity: .55;
+  cursor: default;
+}
+
+:focus-visible {
+  outline: 3px solid #a23f1e;
+  outline-offset: 3px;
+}
+
+.status:not(:empty) {
+  margin: 1rem 0 0;
+  overflow-wrap: anywhere;
+}
+
+.status[data-error=true] {
+  color: #982c19;
+}
+
+.editor-title {
+  margin-bottom: 1.5rem;
+}
+
+.editor-title p {
+  margin: .25rem 0;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(150px,220px) minmax(0,1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+#groups {
+  display: grid;
+  gap: .32rem;
+}
+
+#groups button {
+  font-size: 1rem;
+  text-align: left;
+  border: 0;
+  padding: .62rem .8rem;
+  background: none;
+  border-radius: 4px;
+  color: var(--muted);
+}
+
+#groups button[aria-current=true] {
+  background: var(--tint);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.panel,dialog {
+  padding: clamp(1rem,3vw,2rem);
+}
+
+.panel h2,dialog h2 {
+  font-size: 1.3rem;
+  margin-bottom: 1.1rem;
+}
+
+#fields {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.photo-control {
+  display: grid;
+  justify-items: start;
+  gap: .5rem;
+  border-top: 1px solid var(--line);
+  padding-top: 1rem;
+}
+
+.photo-control small,.empty {
+  color: var(--muted);
+}
+
+.photo-control img,.change-photo {
+  max-width: 100%;
+  width: 180px;
+  height: 115px;
+  object-fit: contain;
+  background: var(--tint);
+  border-radius: 4px;
+}
+
+dialog {
+  color: var(--ink);
+  width: min(540px,94%);
+  max-height: 85dvh;
+}
+
+dialog::backdrop {
+  background: #21231e88;
+}
+
+dialog h3 {
+  font-size: 1rem;
+}
+
+.change {
+  border-top: 1px solid var(--line);
+  padding: .8rem 0;
+}
+
+.change p {
+  white-space: pre-wrap;
+  color: var(--muted);
+}
+
+.dialog-actions {
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+@media(max-width:660px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: .8rem;
+  }
+  #groups {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem;
+  }
+  #groups button {
+    font-size: .9rem;
+  }
+  .editor-title {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  header .actions {
+    font-size: .9rem;
+    gap: .6rem;
+  }
+}
