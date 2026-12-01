@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="შეცვალე შრიფტის სტილი და ზომა Forma-ს ტიპოგრაფიის ლაბორატორიაში.">
+  <meta name="theme-color" content="#f7f6f1">
+  <title>ლაბორატორია — Forma</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="lab.js" defer></script>
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="Forma — მთავარი"><span class="mark" aria-hidden="true"></span>forma<span class="brand-dot">.</span></a>
+    <nav aria-label="მთავარი მენიუ"><a href="index.html">მთავარი</a><a href="lab.html" aria-current="page">ლაბორატორია</a></nav>
+  </header>
+  <main class="lab wrap">
+    <p class="eyebrow"><span class="accent-line"></span> ტიპოგრაფიის სტუდია</p>
+    <h1>ლაბორატორია</h1>
+    <p class="lab-intro">აირჩიე შრიფტი და შეცვალე მისი ზომა.</p>
+    <div class="workbench">
+      <div class="controls">
+        <label for="typeface">შრიფტის სტილი</label>
+        <select id="typeface" lang="en"><option value="serif">Serif</option><option value="sans">Sans Serif</option><option value="mono">Monospace</option></select>
+        <div class="range-label"><label for="size">ზომა</label><output for="size" id="size-value">64 px</output></div>
+        <input id="size" type="range" min="24" max="96" value="64">
+      </div>
+      <div class="proof">
+        <div class="proof-header"><b>FORMA</b><span>შრიფტის ნიმუში</span></div>
+        <p id="specimen" lang="la" data-face="serif">Lorem ipsum dolor sit amet.</p>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap"><span>Forma © 2026</span><span>სტუდენტური დემო</span></footer>
+</body>
+</html>
